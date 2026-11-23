@@ -10,7 +10,7 @@ import { ArrowRight, ArrowUpRight, Clock, MapPin, Phone, ShoppingBag } from "luc
 import { locations, hittaPlats, type Plats } from "./data/platser";
 import menyData from "./data/meny.json";
 import { SUSHIBAR, SUSHIBAR_FAQ, SUSHIBAR_LAGE, SUSHIBAR_STYCKEN } from "./data/sushibar";
-import { menyFor, sidData, BAS } from "./sidor";
+import { menyFor, sidData, BAS, FAQ_START } from "./sidor";
 
 /* ---------- Huvudet: titel, beskrivning, canonical och schema vid klick i appen ---------- */
 
@@ -126,7 +126,7 @@ export const MenyLista = ({ sektioner, rubrikNiva = 3 }: { sektioner: Sektion[];
   );
 };
 
-const Faq = ({ rubrik, fragor }: { rubrik: string; fragor: { q: string; a: string }[] }) => (
+const Faq = ({ rubrik, fragor, children }: { rubrik: string; fragor: { q: string; a: string }[]; children?: ReactNode }) => (
   <section id="faq" className="bg-itamae-cream py-14 md:py-28 px-6">
     <div className="max-w-3xl mx-auto">
       <Etikett>Frågor och svar</Etikett>
@@ -145,8 +145,21 @@ const Faq = ({ rubrik, fragor }: { rubrik: string; fragor: { q: string; a: strin
           </details>
         ))}
       </div>
+      {children}
     </div>
   </section>
+);
+
+/* ---------- Startsidans frågor ---------- */
+
+const lank = "text-itamae-red underline underline-offset-4";
+
+export const StartFaq = () => (
+  <Faq rubrik="Vanliga frågor om Itamae Sushi" fragor={FAQ_START}>
+    <p className="mt-8 text-itamae-gray text-[15px] leading-relaxed">
+      Varje restaurang har en egen sida med meny, öppettider och vägbeskrivning: <Link to="/location/kungsholmen" className={lank}>sushi på Kungsholmen</Link>, <Link to="/location/odengatan" className={lank}>sushi vid Odenplan</Link>, <Link to="/location/hagastaden" className={lank}>sushi i Hagastaden</Link>, <Link to="/location/sundbyberg" className={lank}>Itamae Sushi &amp; Grill i Sundbyberg</Link> och <Link to="/location/danderyd" className={lank}>sushi i Mörby centrum</Link>.
+    </p>
+  </Faq>
 );
 
 const Tider = ({ p, ljus = false }: { p: Plats; ljus?: boolean }) => (

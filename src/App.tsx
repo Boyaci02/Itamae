@@ -21,7 +21,7 @@ import { Routes, Route, Link, useParams, useNavigate, useLocation } from "react-
 import { locations, hittaPlats } from "./data/platser";
 import { publiceradeNyheter } from "./data/nyheter";
 import { FAQ_ALLMAN } from "./sidor";
-import { LocationDetail, RestaurangerPage, MenyPage, NotFound, SidHuvud, SushiBarPage } from "./sidkomponenter";
+import { LocationDetail, RestaurangerPage, MenyPage, NotFound, SidHuvud, SushiBarPage, StartFaq } from "./sidkomponenter";
 
 const ScrollToTop = () => {
   const { pathname } = useLocation();
@@ -1403,6 +1403,7 @@ export default function App() {
               <InstagramFeed />
               <PhotoGallery />
               <Testimonial />
+              <StartFaq />
               <OrderCTA />
             </>
           } />

@@ -75,8 +75,8 @@ const allaPlatser: Plats[] = [
     mapIframe: KARTA("https://www.google.com/maps/embed?pb=!3m2!1sen!2ses!4v1772748550829!5m2!1sen!2ses!6m8!1m7!1sV1pAMf7nhbQiMKkkCxsVoA!2m2!1d59.33299706809522!2d18.04512301671291!3f315.73257326866565!4f0.4191554857457902!5f0.7820865974627469"),
     omraden: ["Kungsholmen", "Rådhuset", "Fridhemsplan", "Kungsbron", "Stockholm"],
     seo: {
-      titel: "Sushi och japansk restaurang på Kungsholmen | Itamae, Fleminggatan 16",
-      beskrivning: "Japansk restaurang på Fleminggatan 16, nära Rådhuset och Fridhemsplan. Sushi, sashimi och poké bowls, öppet 11–21 alla dagar. Se menyn med priser och beställ take away.",
+      titel: "Sushi och japansk restaurang på Kungsholmen | Itamae Sushi",
+      beskrivning: "Sushi och japansk restaurang på Fleminggatan 16, Kungsholmen. Sashimi och poké bowls, öppet 11–21 alla dagar. Se menyn med priser och beställ take away.",
     },
     h1: "Japansk restaurang och sushi på Kungsholmen",
     etikett: "Itamae Kungsholmen · Fleminggatan 16",
@@ -203,7 +203,7 @@ const allaPlatser: Plats[] = [
     mapIframe: KARTA("https://www.google.com/maps/embed?pb=!3m2!1sen!2ses!4v1772748289780!5m2!1sen!2ses!6m8!1m7!1sxL07DVIDAr6wlcF-tvvLdg!2m2!1d59.34740445412145!2d18.03680259775461!3f308.7897302305288!4f3.7136599781424167!5f1.8719637665788689"),
     omraden: ["Hagastaden", "Norra Stationsgatan", "Karolinska", "Norrtull", "S:t Eriksplan", "Stockholm"],
     seo: {
-      titel: "Sushi i Hagastaden | Itamae, Norra Stationsgatan 66",
+      titel: "Sushi i Hagastaden, Norra Stationsgatan 66 | Itamae Sushi",
       beskrivning: "Sushi och poké bowls på Norra Stationsgatan 66 i Hagastaden, nära Karolinska och Torsplan. Öppet 11–21 alla dagar. Se menyn med priser och beställ.",
     },
     h1: "Sushi i Hagastaden",

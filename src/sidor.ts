@@ -138,6 +138,14 @@ export const FAQ_ALLMAN = [
   { q: "Vad betyder Itamae?", a: "Itamae betyder köksmästare på japanska, det högsta en sushikock kan nå." },
 ];
 
+/** Frågorna på startsidan. Svaren bygger på fakta i platser.ts, meny.json och FAQ_ALLMAN. */
+export const FAQ_START = [
+  { q: "Har Itamae öppet nu?", a: "Mellan 11.00 och 21.00 har alla fem restauranger öppet, varje dag i veckan. Kungsholmen, Odengatan, Hagastaden och Danderyd stänger 21.00. Sundbyberg stänger 21.00 söndag till torsdag och 22.00 fredag och lördag." },
+  { q: "Vilken Itamae ligger närmast mig?", a: "Vi har fem restauranger: Fleminggatan 16 på Kungsholmen, Odengatan 62 vid Odenplan, Norra Stationsgatan 66 i Hagastaden, Landsvägen 33 i Sundbyberg och Golfvägen 2 i Mörby centrum, Danderyd. Alla öppnar 11.00 varje dag. Beställ take away på Qopla och hämta på den som ligger närmast dig." },
+  { q: "Kan jag äta sushi till lunch hos Itamae?", a: "Ja. Alla fem restauranger öppnar 11.00, så lunchen går att hämta tidigt. En Nami med åtta bitar kostar 129 kr och en poké bowl från 159 kr. Beställ på Qopla i förväg, så står maten klar när du kommer." },
+  { q: "Var finns sushi vid Odenplan?", a: "Itamae Odenplan ligger på Odengatan 62, knappt 250 meter från tunnelbanan vid Odenplan. Vi har öppet 11.00–21.00 alla dagar. Beställ på Qopla och hämta, eller få maten levererad via Foodora, Wolt eller Uber Eats." },
+];
+
 const HEM: Sida = {
   titel: "Itamae Sushi | Sushi i Stockholm sedan 2000, fem restauranger",
   beskrivning: "Itamae Sushi har gjort sushi i Stockholm sedan 2000. Fem restauranger: Kungsholmen, Odenplan, Hagastaden, Sundbyberg och Danderyd. Se menyn och beställ take away.",
@@ -149,6 +157,7 @@ const HEM: Sida = {
       name: "Itamaes restauranger",
       itemListElement: locations.map((p, i) => ({ "@type": "ListItem", position: i + 1, item: restaurangUtanMeny(p) })),
     },
+    faqSchema(FAQ_START),
   ),
   status: 200,
 };
