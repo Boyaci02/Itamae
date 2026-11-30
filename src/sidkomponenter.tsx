@@ -157,7 +157,7 @@ const lank = "text-itamae-red underline underline-offset-4";
 export const StartFaq = () => (
   <Faq rubrik="Vanliga frågor om Itamae Sushi" fragor={FAQ_START}>
     <p className="mt-8 text-itamae-gray text-[15px] leading-relaxed">
-      Varje restaurang har en egen sida med meny, öppettider och vägbeskrivning: <Link to="/location/kungsholmen" className={lank}>sushi på Kungsholmen</Link>, <Link to="/location/odengatan" className={lank}>sushi vid Odenplan</Link>, <Link to="/location/hagastaden" className={lank}>sushi i Hagastaden</Link>, <Link to="/location/sundbyberg" className={lank}>Itamae Sushi &amp; Grill i Sundbyberg</Link> och <Link to="/location/danderyd" className={lank}>sushi i Mörby centrum</Link>.
+      Varje restaurang har en egen sida med meny, öppettider och vägbeskrivning: <Link to="/location/kungsholmen" className={lank}>sushi på Kungsholmen</Link>, <Link to="/location/odengatan" className={lank}>sushi på Odengatan vid Odenplan</Link>, <Link to="/location/hagastaden" className={lank}>sushi i Hagastaden</Link>, <Link to="/location/sundbyberg" className={lank}>Itamae Sushi &amp; Grill i Sundbyberg</Link> och <Link to="/location/danderyd" className={lank}>sushi i Mörby centrum</Link>. Om menyn, priserna och take away på alla fem kan du läsa på sidan om vår <Link to="/sushi-bar" className={lank}>sushi bar i Stockholm</Link>.
     </p>
   </Faq>
 );

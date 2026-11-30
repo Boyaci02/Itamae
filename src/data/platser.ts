@@ -75,10 +75,10 @@ const allaPlatser: Plats[] = [
     mapIframe: KARTA("https://www.google.com/maps/embed?pb=!3m2!1sen!2ses!4v1772748550829!5m2!1sen!2ses!6m8!1m7!1sV1pAMf7nhbQiMKkkCxsVoA!2m2!1d59.33299706809522!2d18.04512301671291!3f315.73257326866565!4f0.4191554857457902!5f0.7820865974627469"),
     omraden: ["Kungsholmen", "Rådhuset", "Fridhemsplan", "Kungsbron", "Stockholm"],
     seo: {
-      titel: "Sushi och japansk restaurang på Kungsholmen | Itamae Sushi",
+      titel: "Sushi på Kungsholmen, japansk restaurang | Itamae Sushi",
       beskrivning: "Sushi och japansk restaurang på Fleminggatan 16, Kungsholmen. Sashimi och poké bowls, öppet 11–21 alla dagar. Se menyn med priser och beställ take away.",
     },
-    h1: "Japansk restaurang och sushi på Kungsholmen",
+    h1: "Sushi och japansk restaurang på Kungsholmen",
     etikett: "Itamae Kungsholmen · Fleminggatan 16",
     ingress: "Vår restaurang på Fleminggatan ligger på östra Kungsholmen, några minuter från T-bana Rådhuset. Köket öppnar klockan elva varje dag.",
     stycken: [
@@ -139,10 +139,10 @@ const allaPlatser: Plats[] = [
     mapIframe: KARTA("https://www.google.com/maps/embed?pb=!3m2!1sen!2ses!4v1772748413372!5m2!1sen!2ses!6m8!1m7!1sJquFglDsorZyMqVrdUDX5A!2m2!1d59.34320043629675!2d18.05224510701819!3f333.0793921462883!4f-5.581497786661785!5f2.755265777737071"),
     omraden: ["Odenplan", "Vasastan", "Odengatan", "Rådmansgatan", "Stockholm"],
     seo: {
-      titel: "Sushi och japansk restaurang vid Odenplan | Itamae, Odengatan 62",
-      beskrivning: "Japansk restaurang på Odengatan 62 i Vasastan, ett par minuter från Odenplan. Sushi och poké bowls, öppet 11–21 alla dagar. Se hela menyn med priser och beställ take away.",
+      titel: "Sushi på Odengatan 62 vid Odenplan | Itamae Sushi",
+      beskrivning: "Sushi och poké bowls på Odengatan 62 i Vasastan, ett par minuter från Odenplan. Öppet 11–21 alla dagar. Se menyn med priser och beställ take away.",
     },
-    h1: "Japansk restaurang och sushi vid Odenplan",
+    h1: "Sushi på Odengatan vid Odenplan",
     etikett: "Itamae Odenplan · Odengatan 62",
     ingress: "Itamae på Odengatan 62 ligger i Vasastan, ett par hundra meter öster om Odenplan. Här har vi också vårt kontor.",
     stycken: [

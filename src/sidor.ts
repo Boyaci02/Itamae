@@ -144,11 +144,13 @@ export const FAQ_START = [
   { q: "Vilken Itamae ligger närmast mig?", a: "Vi har fem restauranger: Fleminggatan 16 på Kungsholmen, Odengatan 62 vid Odenplan, Norra Stationsgatan 66 i Hagastaden, Landsvägen 33 i Sundbyberg och Golfvägen 2 i Mörby centrum, Danderyd. Alla öppnar 11.00 varje dag. Beställ take away på Qopla och hämta på den som ligger närmast dig." },
   { q: "Kan jag äta sushi till lunch hos Itamae?", a: "Ja. Alla fem restauranger öppnar 11.00, så lunchen går att hämta tidigt. En Nami med åtta bitar kostar 129 kr och en poké bowl från 159 kr. Beställ på Qopla i förväg, så står maten klar när du kommer." },
   { q: "Var finns sushi vid Odenplan?", a: "Itamae Odenplan ligger på Odengatan 62, knappt 250 meter från tunnelbanan vid Odenplan. Vi har öppet 11.00–21.00 alla dagar. Beställ på Qopla och hämta, eller få maten levererad via Foodora, Wolt eller Uber Eats." },
+  { q: "Vilken sushi ska jag välja hos Itamae vid Odenplan?", a: "Vet du inte vad du vill ha på Itamae Odenplan, Odengatan 62, är Joo ett bra ställe att börja: elva bitar blandad nigiri och norimaki för 159 kr. Gillar du rullar finns Rainbow Roll med lax, tonfisk och räkor ovanpå för 175 kr, och vår egen Itamae Special Roll med tempurafriterad räka och halstrad laxöring för 185 kr." },
+  { q: "Var hittar jag bra sushi i Sundbyberg?", a: "Itamae Sushi & Grill ligger på Landsvägen 33 i Sundbybergs centrum, runt 100 meter från tunnelbanan. Här finns samma sushi som på våra andra restauranger och dessutom Crispy Tuna Roll, Tonkatsu Roll och två sushiburritos. Vill någon i sällskapet hellre ha hamburgare görs burgarna på högrev och bringa och serveras med pommes." },
 ];
 
 const HEM: Sida = {
-  titel: "Itamae Sushi | Sushi i Stockholm sedan 2000, fem restauranger",
-  beskrivning: "Itamae Sushi har gjort sushi i Stockholm sedan 2000. Fem restauranger: Kungsholmen, Odenplan, Hagastaden, Sundbyberg och Danderyd. Se menyn och beställ take away.",
+  titel: "Sushi i Stockholm sedan 2000, fem ställen | Itamae Sushi",
+  beskrivning: "Itamae har gjort sushi i Stockholm sedan 2000. Fem restauranger: Kungsholmen, Odenplan, Hagastaden, Sundbyberg och Danderyd. Se menyn, beställ take away.",
   schema: graf(
     organisation,
     { "@type": "WebSite", "@id": `${BAS}/#webbplats`, url: `${BAS}/`, name: "Itamae Sushi", inLanguage: "sv", publisher: { "@id": ORG_ID } },
@@ -194,8 +196,8 @@ export function sidData(pathname: string): Sida {
   switch (vag) {
     case "/restauranger":
       return {
-        titel: "Våra sushirestauranger i Stockholm | Itamae Sushi",
-        beskrivning: "Fem Itamae i Stockholm: Fleminggatan på Kungsholmen, Odengatan vid Odenplan, Hagastaden, Sundbyberg och Mörby centrum i Danderyd. Adresser, öppettider och menyer.",
+        titel: "Sushirestaurang i Stockholm, fem adresser | Itamae Sushi",
+        beskrivning: "Fem sushirestauranger i Stockholm: Kungsholmen, Odenplan, Hagastaden, Sundbyberg och Mörby centrum i Danderyd. Adresser, öppettider, menyer och take away.",
         schema: graf(organisation, ...locations.map(restaurangUtanMeny), brodsmulor([["Start", "/"], ["Restauranger", "/restauranger"]])),
         status: 200,
       };
