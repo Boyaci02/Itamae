@@ -274,10 +274,10 @@ const allaPlatser: Plats[] = [
     mapIframe: KARTA("https://www.google.com/maps/embed?pb=!3m2!1sen!2ses!4v1772748163634!5m2!1sen!2ses!6m8!1m7!1sy9eZvuDyk5x5BMHALuCzMw!2m2!1d59.35990314274139!2d17.97223218007605!3f250.7489!4f0!5f0.7820865974627469"),
     omraden: ["Sundbyberg", "Sundbybergs centrum", "Landsvägen", "Solna strand", "Duvbo"],
     seo: {
-      titel: "Sushi och take away i Sundbyberg | Itamae Sushi & Grill, Landsvägen 33",
-      beskrivning: "Japansk restaurang med sushi, poké bowls och hamburgare på Landsvägen 33 i Sundbybergs centrum. Öppet 11–21, fredag och lördag till 22. Se menyn med priser och beställ take away.",
+      titel: "Sushi i Sundbyberg, Landsvägen 33 | Itamae Sushi & Grill",
+      beskrivning: "Sushi, poké bowls och hamburgare på Landsvägen 33 i Sundbybergs centrum. Öppet 11–21, fredag och lördag till 22. Se menyn med priser och beställ take away.",
     },
-    h1: "Sushi, grill och take away i Sundbyberg",
+    h1: "Sushi i Sundbyberg, med grill och take away",
     etikett: "Itamae Sushi & Grill · Landsvägen 33",
     ingress: "I Sundbyberg heter vi Itamae Sushi & Grill. Restaurangen ligger på Landsvägen 33, mitt i centrum och ett par minuter från stationen.",
     stycken: [
@@ -315,6 +315,7 @@ const allaPlatser: Plats[] = [
       { q: "Hur tar jag mig till restaurangen?", a: "Landsvägen 33 ligger runt 100 meter från tunnelbanan vid Sundbybergs centrum. Pendeltåg och tvärbana stannar också i centrum." },
       { q: "Kan jag beställa take away eller hemleverans?", a: "Ja. Beställ på Qopla och hämta i restaurangen, eller välj leverans via Foodora, Wolt eller Uber Eats." },
       { q: "Vad kostar maten?", a: "Blandad sushi kostar 129 kr för åtta bitar, 159 kr för elva och 189 kr för fjorton. Poké bowls kostar 159–179 kr och hamburgarna 139–145 kr med pommes." },
+      { q: "Kan jag äta lunch i Sundbyberg hos Itamae?", a: "Ja. Itamae Sushi & Grill på Landsvägen 33 öppnar 11.00 varje dag, runt 100 meter från tunnelbanan vid Sundbybergs centrum. En Nami med åtta bitar kostar 129 kr, poké bowls 159–179 kr och hamburgarna 139–145 kr med pommes. Beställ på Qopla i förväg, så står maten klar när du kommer." },
       { q: "Hur betalar jag?", a: "Restaurangen är kontantfri. Vi tar kort och Swish." },
     ],
     tips: ["Kimosabe Burger", "Crispy Tuna Roll", "Panko Chicken Bowl", "Familjesushi"],
@@ -338,10 +339,10 @@ const allaPlatser: Plats[] = [
     mapIframe: KARTA("https://www.google.com/maps/embed?pb=!3m2!1sen!2ses!4v1772748474107!5m2!1sen!2ses!6m8!1m7!1sBj9pkpyWlavRp11sY6ZxyA!2m2!1d59.39671684193847!2d18.03666504119831!3f65.52715188774451!4f-1.2362561577949123!5f1.8051929351732046"),
     omraden: ["Danderyd", "Mörby centrum", "Danderyds centrum", "Mörby", "Djursholm"],
     seo: {
-      titel: "Sushi och lunch i Mörby centrum, Danderyd | Itamae, Golfvägen 2",
-      beskrivning: "Sushirestaurang på Golfvägen 2 vid Mörby centrum, i dag Danderyds centrum. Lunch, take away och middag att ta hem, öppet 11–21 alla dagar. Se menyn med priser och beställ.",
+      titel: "Sushi i Danderyd, lunch i Mörby centrum | Itamae Sushi",
+      beskrivning: "Sushi i Danderyd på Golfvägen 2 vid Mörby centrum, i dag Danderyds centrum. Lunch och take away, öppet 11–21 alla dagar. Se menyn med priser och beställ.",
     },
-    h1: "Sushi och lunch i Mörby centrum, Danderyd",
+    h1: "Sushi i Danderyd, lunch i Mörby centrum",
     etikett: "Itamae Danderyd · Golfvägen 2",
     ingress: "Vår restaurang i Danderyd ligger på Golfvägen 2 vid Mörby centrum, som i dag heter Danderyds centrum. Tunnelbanan har ändstation ett par hundra meter bort.",
     stycken: [
